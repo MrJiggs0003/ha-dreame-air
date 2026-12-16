@@ -19,6 +19,7 @@ It works through Dreame's cloud, the same way the app does, so it needs an inter
 | PM10 | `dreame.airp.cvf24a` | Untested | Fan (on/off, speed, modes), PM2.5, PM10, PM1, TVOC, formaldehyde, temperature, humidity, HEPA and carbon filters, off timer |
 | TP20 | `dreame.airp.u2630` | Untested | Speed, modes, PM2.5, air quality, filter, child lock, off timer. **No power control** (see below) |
 | AirPursue PM20 | `dreame.airp.u2402` | Sensors only | PM2.5, PM10, PM1, TVOC, temperature, humidity, air quality, mode, fan speed, filters. **No controls** |
+| AirPursue PM10 | `dreame.airp.u2401` | Sensors only | PM2.5, PM10, PM1, TVOC, formaldehyde, temperature, humidity, air quality, mode, fan speed, off timer, HEPA and carbon filters. **No controls** |
 
 "Untested" profiles come from other owners' published findings and haven't been tried by this project. If you have one, please [report](https://github.com/MrJiggs0003/ha-dreame-air/issues) what works and what doesn't.
 
@@ -153,5 +154,6 @@ What changed in each version is in [CHANGELOG.md](https://github.com/MrJiggs0003
 - [CodyJon/dreame-ap10-integration](https://github.com/CodyJon/dreame-ap10-integration): the AP10 property map and the original protocol reverse-engineering.
 - [CyberoniOntoni/dreame-TP20-integration](https://github.com/CyberoniOntoni/dreame-TP20-integration): the PM10 and TP20 property maps, and the TP20 hazards.
 - [osmnnl/dreame-pm20](https://github.com/osmnnl/dreame-pm20) (MIT): the PM20 property map.
+- [KalfDmytro/dreame-pm30-integration](https://github.com/KalfDmytro/dreame-pm30-integration) (MIT): the PM30 property map, which located the AirPursue PM10's filter addresses.
 
 No code was copied from projects without a license; only the factual property and command numbers were used, with thanks. License notices for the MIT projects are in [NOTICE](https://github.com/MrJiggs0003/ha-dreame-air/blob/main/NOTICE).

@@ -71,6 +71,16 @@ def test_pm20_is_read_only_and_heater_untouched() -> None:
     assert (2, 5) not in readable and (2, 6) not in readable
 
 
+def test_airpursue_pm10_is_read_only_and_reset_blocked() -> None:
+    pm10 = get_profile("dreame.airp.u2401")
+    assert pm10.status is Status.READ_ONLY
+    assert not pm10.controllable
+    assert not pm10.actions
+    assert not any(p.writable for p in pm10.props)
+    assert (2, 3) in pm10.unsafe_actions
+    assert pm10.name != get_profile("dreame.airp.cvf24a").name
+
+
 def _values(values: frozenset[int]) -> str:
     low, high = min(values), max(values)
     if values == frozenset(range(low, high + 1)) and high - low > 1:
@@ -161,6 +171,15 @@ SURFACE = {
         "soft_off": (),
         "unsafe_reads": [(2, 5), (2, 6)],
         "unsafe_actions": [],
+    },
+    "dreame.airp.u2401": {
+        "status": "read_only",
+        "writes": {},
+        "actions": {},
+        "power_action": None,
+        "soft_off": (),
+        "unsafe_reads": [],
+        "unsafe_actions": [(2, 3)],
     },
 }
 

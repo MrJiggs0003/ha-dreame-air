@@ -11,7 +11,7 @@ body:
     id: model
     attributes:
       label: Model
-      options: [FP10, AP10, PM10, TP20, AirPursue PM20]
+      options: [FP10, AP10, PM10, TP20, AirPursue PM20, AirPursue PM10]
     validations:
       required: true
   - type: input
