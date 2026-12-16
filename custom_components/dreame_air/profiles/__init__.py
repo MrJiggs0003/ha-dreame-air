@@ -122,9 +122,9 @@ ON_OFF = frozenset({0, 1})
 def all_profiles() -> list[Profile]:
     """Return every known profile."""
     # Imported here: the model modules import the dataclasses above.
-    from . import ap10, fp10, pm10, pm20, tp20
+    from . import ap10, fp10, pm10, pm20, tp20, u2401
 
-    return [fp10.PROFILE, ap10.PROFILE, pm10.PROFILE, tp20.PROFILE, pm20.PROFILE]
+    return [fp10.PROFILE, ap10.PROFILE, pm10.PROFILE, tp20.PROFILE, pm20.PROFILE, u2401.PROFILE]
 
 
 def get_profile(model: str) -> Profile | None:
